@@ -25,6 +25,8 @@
 
 * If the User is login in to the system for the first time then the user would be registering with the application.
 * There are few mandatory columns where the user has to enter their details which are **First Name**,**Email ID**, **Password**,**Confirm Password**.
+![](https://github.com/neerajpadarthi/CS5551_TEAM8_LAB37/blob/master/Documents/RegisterPage.PNG)
+
 
 # Registration Screen - Validations
 
