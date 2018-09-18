@@ -34,11 +34,23 @@
 * Email ID should be an valid one verified it by using **Regular Expression**.
 * Password and Confirm Password should be same.
 * Alphabets cannot be entered in Mobile number field and also it should be exactly 10characters in length.
-* Below are the few screenshots which includes validations
+* Below is the screenshot which includes the front-end validation.
+
+![](https://github.com/neerajpadarthi/CS5551_TEAM8_LAB37/blob/master/Documents/registerPageFrontEndValidation.PNG)
 
 # Registration Screen - Code
 
-* 
+* Used **onblur**,**onfocus** and **Keyup** methods for tab out and key In validation for the input fields.
+* Once all the validation are true then we are setting the local storage and passing the control to the login page.
+* Below are the screen shots which includes the validations and setting the local storage values.
+
+![](https://github.com/neerajpadarthi/CS5551_TEAM8_LAB37/blob/master/Documents/registrationPageValidations.PNG)
+
+![](https://github.com/neerajpadarthi/CS5551_TEAM8_LAB37/blob/master/Documents/registrationPageSetting.PNG)
+
+
+
+
 
        
 
