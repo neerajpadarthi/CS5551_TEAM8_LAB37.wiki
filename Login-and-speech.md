@@ -1,7 +1,7 @@
 
 ## Login Page:
 
-* User name and password is got from user and validation is done.
+* User enters User name and password. Validation is done by the page.
 * If any fields are empty or If user name and password did not match or any of fields proper error is thrown.
 * If user has not signed in yet user can register by clicking link page.
 * User can also login using Facebook and Google.
