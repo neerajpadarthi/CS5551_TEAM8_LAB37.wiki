@@ -1,11 +1,18 @@
 
 ## Login Page:
 
-User name and password is got from user and validation is done if any fields are empty. If user name and password did not match or any of fields are empty proper error is thrown.If user has not signed in yet user can register by clicking link page.
+* User name and password is got from user and validation is done.
+* If any fields are empty or If user name and password did not match or any of fields proper error is thrown.
+* If user has not signed in yet user can register by clicking link page.
+* User can also login using Facebook and Google.
 
 ![](https://github.com/neerajpadarthi/CS5551_TEAM8_LAB37/blob/master/documents/Login%20Page.PNG)
 
-Register page will store user name and password in local storage. When redirected to login page it will get key pair values from local storage and compare it with user input. If successful redirected to homepage otherwise error message will be thrown. User can also sign in using Google and Facebook.
+## Login Page Validation
+
+* Register page will store user name and password in local storage.
+* When user clicks login button after entering credentials login page it will get key values pairs from local storage and compare it with user input. 
+* If successful redirects to homepage otherwise error message will be thrown. 
 
 ![](https://github.com/neerajpadarthi/CS5551_TEAM8_LAB37/blob/master/documents/Login_ValidationCode.PNG)
 
