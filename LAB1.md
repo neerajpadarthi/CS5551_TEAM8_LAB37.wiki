@@ -170,6 +170,25 @@ https://youtu.be/QBnF4HdGxP8
 ![](https://github.com/neerajpadarthi/CS5551_TEAM8_LAB37/blob/master/Documents/SchoolLibrarySystem.png)
 
 # lint report
+
 ![](https://github.com/neerajpadarthi/CS5551_TEAM8_LAB37/blob/master/Documents/lint.PNG)
 
+# Burndown chart for 1st increment
 
+![](https://github.com/neerajpadarthi/CS5551_TEAM8_LAB37/blob/master/Documents/increment1.PNG)  
+
+# Burndown chart for 2nd increment
+
+![](https://github.com/neerajpadarthi/CS5551_TEAM8_LAB37/blob/master/Documents/increment2.PNG)
+
+# Burndown chart for 3rd increment
+
+![](https://github.com/neerajpadarthi/CS5551_TEAM8_LAB37/blob/master/Documents/increment3.PNG)
+
+# Issues created for this project
+
+![](https://github.com/neerajpadarthi/CS5551_TEAM8_LAB37/blob/master/Documents/issues.PNG)    
+
+# Contributions
+
+https://github.com/neerajpadarthi/CS5551_TEAM8_LAB37/blob/master/Documents/contribution.PNG
