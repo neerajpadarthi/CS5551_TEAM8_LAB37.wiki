@@ -25,7 +25,7 @@ First we obtain OAuth 2.0 credentials like client ID from the Google developer A
 ![](https://github.com/neerajpadarthi/CS5551_TEAM8_LAB37/blob/master/documents/client_ID.PNG)
 
 Created sign with Google button with that already makes use of default settings.
-https://github.com/neerajpadarthi/CS5551_TEAM8_LAB37/blob/master/documents/google_Button.PNG
+![](https://github.com/neerajpadarthi/CS5551_TEAM8_LAB37/blob/master/documents/google_Button.PNG)
 
 Then on click of button user details are fetched as shown in below JavaScript code and is redirected to homepage.
 ![](https://github.com/neerajpadarthi/CS5551_TEAM8_LAB37/blob/master/documents/googleScript.PNG)
@@ -40,6 +40,15 @@ JavaScript in my HTML that will asynchronously load the SDK into my pages. The a
 
 ![](https://github.com/neerajpadarthi/CS5551_TEAM8_LAB37/blob/master/documents/SDK_Facebook.PNG)
 
-Speech to text:
+## Speech to text Module
+
+Features:
+
+* User will press start recognition button.
+* User start speaking and module will display everything said by user.
+* Module detects multiple voices.
+* User can pause recognition. 
 
 ![](https://github.com/neerajpadarthi/CS5551_TEAM8_LAB37/blob/master/documents/speech%20to%20text.PNG)
+
+
