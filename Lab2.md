@@ -32,6 +32,8 @@
 
 ![](https://github.com/neerajpadarthi/CS5551_TEAM8_LAB37/blob/master/Lab2/documnet/Register3.PNG)
 
+![](https://github.com/neerajpadarthi/CS5551_TEAM8_LAB37/blob/master/Lab2/documnet/FirebaseAdd.PNG)
+
 ## Registration Page Validation
 
 Both email ID and password fields are mandatory and hence have to entered other wise error message will be displayed.
@@ -39,6 +41,16 @@ Both email ID and password fields are mandatory and hence have to entered other 
 ![](https://github.com/neerajpadarthi/CS5551_TEAM8_LAB37/blob/master/Lab2/documnet/Register2.PNG) 
 
 ## Registration Page Code
+
+![](https://github.com/neerajpadarthi/CS5551_TEAM8_LAB37/blob/master/Lab2/documnet/registerCode1.PNG)
+
+![](https://github.com/neerajpadarthi/CS5551_TEAM8_LAB37/blob/master/Lab2/documnet/registerCode2.PNG)
+
+![](https://github.com/neerajpadarthi/CS5551_TEAM8_LAB37/blob/master/Lab2/documnet/registerCode3.PNG)
+
+![](https://github.com/neerajpadarthi/CS5551_TEAM8_LAB37/blob/master/Lab2/documnet/registerCode4.PNG)
+
+![](https://github.com/neerajpadarthi/CS5551_TEAM8_LAB37/blob/master/Lab2/documnet/FirebaseAdd.PNG)
 
 
 ## Login Page
@@ -58,6 +70,12 @@ Both email ID and password fields are mandatory and hence have to entered other 
 
 ## Login Code
 
+![](https://github.com/neerajpadarthi/CS5551_TEAM8_LAB37/blob/master/Lab2/documnet/LoginCode1.PNG)
+
+![](https://github.com/neerajpadarthi/CS5551_TEAM8_LAB37/blob/master/Lab2/documnet/LoginCode2.PNG)
+
+![](https://github.com/neerajpadarthi/CS5551_TEAM8_LAB37/blob/master/Lab2/documnet/LoginCode3.PNG)
+
 ## Sentiment Analysis.
 
  Upon entry of statement by used application will give us negative and positive sentiment of the statement.
@@ -75,6 +93,16 @@ Scenario 2 : Input- "I am sad "
 ![](https://github.com/neerajpadarthi/CS5551_TEAM8_LAB37/blob/master/Lab2/documnet/negative.PNG)
 
 ## Sentiment Analysis Code
+
+![](https://github.com/neerajpadarthi/CS5551_TEAM8_LAB37/blob/master/Lab2/documnet/homeImport.PNG)
+
+![](https://github.com/neerajpadarthi/CS5551_TEAM8_LAB37/blob/master/Lab2/documnet/homeAPi.PNG)
+
+![](https://github.com/neerajpadarthi/CS5551_TEAM8_LAB37/blob/master/Lab2/documnet/ResponseAPI.PNG)
+
+![](https://github.com/neerajpadarthi/CS5551_TEAM8_LAB37/blob/master/Lab2/documnet/homemain.PNG)
+
+
 
 ## Hardware Used
 
