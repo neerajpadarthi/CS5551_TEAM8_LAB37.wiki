@@ -157,6 +157,10 @@ If the mic image on the screen is clicked below method will be invoked. New inte
 
 ![](https://github.com/neerajpadarthi/CS5551_TEAM8_LAB37/blob/master/Lab2/documnet/issues.PNG)
 
+## Contribution Chart
+
+![](https://github.com/neerajpadarthi/CS5551_TEAM8_LAB37/blob/master/Lab2/documnet/contribution.PNG)
+
 # References
 
 ![](https://github.com/neerajpadarthi/CS5551_TEAM8_LAB37/blob/master/Lab2/documnet/References.PNG)
