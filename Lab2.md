@@ -155,11 +155,11 @@ If the mic image on the screen is clicked below method will be invoked. New inte
 
 ## Issues created for project
 
+![](https://github.com/neerajpadarthi/CS5551_TEAM8_LAB37/blob/master/Lab2/documnet/issues.PNG)
+
 # References
 
-https://www.uclassify.com/docs/restapi
-
-https://www.youtube.com/watch?v=tJVBXCNtUuk
+![](https://github.com/neerajpadarthi/CS5551_TEAM8_LAB37/blob/master/Lab2/documnet/References.PNG)
 
 
 
