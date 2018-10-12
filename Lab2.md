@@ -110,6 +110,12 @@ Scenario 2 : Input- "I am sad "
 
 ## Mic Code
 
+![](https://github.com/neerajpadarthi/CS5551_TEAM8_LAB37/blob/master/Lab2/documnet/Hardware1.PNG)
+
+![](https://github.com/neerajpadarthi/CS5551_TEAM8_LAB37/blob/master/Lab2/documnet/Hardware2.PNG)
+
+
+
 ## Burndown chart for 1st increment
 
 ![](https://github.com/neerajpadarthi/CS5551_TEAM8_LAB37/blob/master/Lab2/documnet/BurndownChart1.PNG)
