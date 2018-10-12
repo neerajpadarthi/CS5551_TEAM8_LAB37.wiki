@@ -32,6 +32,8 @@
 
 ![](https://github.com/neerajpadarthi/CS5551_TEAM8_LAB37/blob/master/Lab2/documnet/Register3.PNG)
 
+After successful registration we can see email and password is added to Firebase.
+
 ![](https://github.com/neerajpadarthi/CS5551_TEAM8_LAB37/blob/master/Lab2/documnet/FirebaseAdd.PNG)
 
 ## Registration Page Validation
