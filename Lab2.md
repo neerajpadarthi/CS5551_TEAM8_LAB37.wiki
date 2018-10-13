@@ -6,7 +6,7 @@
 
 # Below is our application demo
 
-# Objective
+# Objective - Android
 
 ## Android
 
@@ -143,6 +143,117 @@ If the mic image on the screen is clicked below method will be invoked. New inte
 
 ![](https://github.com/neerajpadarthi/CS5551_TEAM8_LAB37/blob/master/Lab2/documnet/Hardware2.PNG)
 
+# IONIC Mashup
+
+## IONIC - Objective
+
+* The main objective of this application is to create a Mashup page that should have two web services and one Cordova plugin.
+
+## IONIC - Features
+
+* local storage is used to save the user login and password values.
+* Used an API for finding the wiki details of the searched result.
+* Used an API for finding the fun details about the number searched.
+* Used a plugin for Barcode for finding the details about the product scanned.
+
+## IONIC - Registration Screen
+
+* If the User is login in to the system for the first time then the user would be registering with the application.
+* There are few mandatory columns where the user has to enter their details which are User Name, Password, Confirm Password.
+
+ ![](https://github.com/neerajpadarthi/CS5551_TEAM8_LAB37/blob/master/Lab2/documnet/IMG_6151.jpg)
+
+## Registration Screen - Validations
+
+* Entered values in User Name, Password and Confirm Password should be of at least of three characters.
+
+## Registration Screen - Code
+
+* Once all the validation are true then we are setting the local storage and passing the control to the login page.
+* Below are the screenshots which includes the validations and setting the local storage values.
+
+ ![](https://github.com/neerajpadarthi/CS5551_TEAM8_LAB37/blob/master/Lab2/documnet/register.PNG)
+
+## Login Page 
+
+* User enters Username and Password. Validation is done by the page.
+* If any fields are empty or If Username and Password did not match or any of fields proper error is thrown.
+* If user has not signed in yet user can register by clicking link page.     
+
+  ![](https://github.com/neerajpadarthi/CS5551_TEAM8_LAB37/blob/master/Lab2/documnet/IMG_6150.jpg)
+
+## Login Page - Code
+
+* Register page will store user name and password in local storage.
+* When user clicks login button after entering credentials login page it will get key values pairs from local storage and compare it with user input.
+* If successful redirects to homepage otherwise error message will be thrown.
+
+  ![](https://github.com/neerajpadarthi/CS5551_TEAM8_LAB37/blob/master/Lab2/documnet/index.PNG)
+
+## Home Page 
+
+* When the user is directed to this page, user would be seeing the information about the mash up application.
+* This page includes a menu item including the API's and Plugin used in this App.
+
+  ![](https://github.com/neerajpadarthi/CS5551_TEAM8_LAB37/blob/master/Lab2/documnet/IMG_6152.jpg) 
+
+  ![](https://github.com/neerajpadarthi/CS5551_TEAM8_LAB37/blob/master/Lab2/documnet/IMG_6153.jpg) 
+  
+## Home Page - Code
+
+* Information listed in the home page is defined here.
+* When a particular menu is selected it routes to a new page 
+
+  ![](https://github.com/neerajpadarthi/CS5551_TEAM8_LAB37/blob/master/Lab2/documnet/playlists.PNG)
+
+  ![](https://github.com/neerajpadarthi/CS5551_TEAM8_LAB37/blob/master/Lab2/documnet/menu.PNG)
+
+## Knowledge Search 
+
+* User will be entering the value in the search box and click on submit.
+* Once the value is entered, the entered value would be appended to the API and response is the Json Format which would be used to parse the required information.
+* Once the values are fetched it would display it in the result section which would be only triggered once the submit button is clicked.
+
+  ![](https://github.com/neerajpadarthi/CS5551_TEAM8_LAB37/blob/master/Lab2/documnet/IMG_6154.jpg)
+
+  ![](https://github.com/neerajpadarthi/CS5551_TEAM8_LAB37/blob/master/Lab2/documnet/knowledge.PNG)
+
+## Number Fun Search 
+
+* This API is used to fetch the facts about the number searched by the user.
+* The main operation is triggered only when the submit button is clicked.
+* The input values are number and the typeof number which is data and math.
+* If date is entered it would fetch details in date perspective and same with the math option which would produce in the math perspective. 
+* Once the value is entered, the entered value would be appended to the API and response is the Json Format which would be used to parse the required information.
+* Once the values are fetched it would display it in the result section which would be only triggered once the submit button is clicked.
+
+  ![](https://github.com/neerajpadarthi/CS5551_TEAM8_LAB37/blob/master/Lab2/documnet/IMG_6154.jpg) 
+ 
+  ![](https://github.com/neerajpadarthi/CS5551_TEAM8_LAB37/blob/master/Lab2/documnet/search.PNG)
+
+
+## Barcode Scanner
+
+* Implemented this logic by installing the Cordova Barcode Plugin.
+* By clicking on button it would scan the barcode via camera which is on a product and would display the product information.
+* Each functionality has a separate controller.
+
+  ![](https://github.com/neerajpadarthi/CS5551_TEAM8_LAB37/blob/master/Lab2/documnet/IMG_6155.jpg) 
+
+  ![](https://github.com/neerajpadarthi/CS5551_TEAM8_LAB37/blob/master/Lab2/documnet/IMG_6156.jpg)
+
+  ![](https://github.com/neerajpadarthi/CS5551_TEAM8_LAB37/blob/master/Lab2/documnet/barcode.PNG)
+
+  ![](https://github.com/neerajpadarthi/CS5551_TEAM8_LAB37/blob/master/Lab2/documnet/controller.PNG) 
+
+## Unit Test Cases
+
+* This application would check whether the user entered fields contains a number or not. If the number is entered a validation would be fired which says numeric cannot be entered as well as test case would be failed.
+* The above logic is implemented in Knowledge search and Number facts.
+
+  ![](https://github.com/neerajpadarthi/CS5551_TEAM8_LAB37/blob/master/Lab2/documnet/testcase.PNG)     
+
+
 ## Burndown chart for 1st increment
 
 ![](https://github.com/neerajpadarthi/CS5551_TEAM8_LAB37/blob/master/Lab2/documnet/BurndownChart1.PNG)
@@ -166,9 +277,3 @@ If the mic image on the screen is clicked below method will be invoked. New inte
 # References
 
 ![](https://github.com/neerajpadarthi/CS5551_TEAM8_LAB37/blob/master/Lab2/documnet/References.PNG)
-
-
-
-
-
-
