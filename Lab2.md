@@ -4,8 +4,6 @@
 ### ``Lab Assignment: 2``
 ***
 
-# Below is our application demo
-
 # Objective - Android
 
 * The main objective of this application is that user will login into the page using login details by registering.
