@@ -12,7 +12,7 @@
 * This application does sentiment analysis using uclassify APIs.It gives us positive and negative sentiment of statement that is entered by user. 
 * This application also does speech recognition.
 
-# FEATURES - Android
+# Features - Android
 
 * Firebase is used for authentication and registering.
 * Product id was used for firebase authentication.
