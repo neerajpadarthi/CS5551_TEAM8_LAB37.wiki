@@ -8,15 +8,11 @@
 
 # Objective - Android
 
-## Android
-
 * The main objective of this application is that user will login into the page using login details by registering.
 * This application does sentiment analysis using uclassify APIs.It gives us positive and negative sentiment of statement that is entered by user. 
 * This application also does speech recognition.
 
-# FEATURES
-
-## Android
+# FEATURES - Android
 
 * Firebase is used for authentication and registering.
 * Product id was used for firebase authentication.
