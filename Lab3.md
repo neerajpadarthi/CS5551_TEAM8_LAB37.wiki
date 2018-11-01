@@ -59,11 +59,19 @@ User can get to know the details of the place he/she wants to travel by entering
 
 ![](https://github.com/neerajpadarthi/CS5551_TEAM8_LAB37)
 
+User can be able to send their queries using this page. There are fields like name and email ID to be entered and their message. 
+
 ![](https://github.com/neerajpadarthi/CS5551_TEAM8_LAB37/blob/master/Lab3/Document/contact1.PNG)
+
+Email ID , Name , Subject and Message are taken as input in html page and these fields are accessed in JS using scope in controller. These fields are sent to server using http get function.
 
 ![](https://github.com/neerajpadarthi/CS5551_TEAM8_LAB37/blob/master/Lab3/Document/nodeangular.PNG)
 
+In google API console page , we enabled Gmail API and then created clientId, clientSecret, refreshToken and accessToken. And which are passed to module as shown below.
+
 ![](https://github.com/neerajpadarthi/CS5551_TEAM8_LAB37/blob/master/Lab3/Document/nodeser1.PNG)
+
+To email,from emails, subject and message are set and is being send to transporter.sendMail funtion and mail will be successfully sent.
 
 ![](https://github.com/neerajpadarthi/CS5551_TEAM8_LAB37/blob/master/Lab3/Document/nodeser2.PNG)
 
