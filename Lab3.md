@@ -57,6 +57,39 @@ User can get to know the details of the place he/she wants to travel by entering
 
 ## Contact Page
 
+![](https://github.com/neerajpadarthi/CS5551_TEAM8_LAB37)
+
+![](https://github.com/neerajpadarthi/CS5551_TEAM8_LAB37/blob/master/Lab3/Document/contact1.PNG)
+
+![](https://github.com/neerajpadarthi/CS5551_TEAM8_LAB37/blob/master/Lab3/Document/nodeangular.PNG)
+
+![](https://github.com/neerajpadarthi/CS5551_TEAM8_LAB37/blob/master/Lab3/Document/nodeser1.PNG)
+
+![](https://github.com/neerajpadarthi/CS5551_TEAM8_LAB37/blob/master/Lab3/Document/nodeser2.PNG)
+
+
+## Profile Page
+
+![](https://github.com/neerajpadarthi/CS5551_TEAM8_LAB37/blob/master/Lab3/Document/profile1.PNG)
+
+Profile details of the user , which user user had entered during registration is stored in mongoDB. They are fetched from mongoDB and are displayed in this page. User will be able to update mobile number by pressing update button provided in the bottom
+
+![](https://github.com/neerajpadarthi/CS5551_TEAM8_LAB37/blob/master/Lab3/Document/profile.PNG)
+
+## Search History Page
+
+![](https://github.com/neerajpadarthi/CS5551_TEAM8_LAB37/blob/master/Lab3/Document/history1.PNG)
+
+Search history of user will be stored in mongoDB which will be fetched and displayed in this page. User will be able to delete the search history using delete all button provided. 
+
+![](https://github.com/neerajpadarthi/CS5551_TEAM8_LAB37/blob/master/Lab3/Document/history.PNG)
+
+## About Page
+
+Details of developers of these pages are displayed in About Page
+
+![](https://github.com/neerajpadarthi/CS5551_TEAM8_LAB37/blob/master/Lab3/Document/about.PNG)
+
 
 
 
@@ -88,11 +121,7 @@ User can get to know the details of the place he/she wants to travel by entering
 
 # References
 
-https://stackoverflow.com/questions/25693280/nodemailer-with-gmail-service-not-working-on-heroku
-
-https://docs.mongodb.com/manual/reference/method/db.collection.update/
-
-https://docs.mongodb.com/manual/tutorial/remove-documents/
+![](https://github.com/neerajpadarthi/CS5551_TEAM8_LAB37/blob/master/Lab3/Document/refer.PNG)
 
 
  
