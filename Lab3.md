@@ -1,8 +1,4 @@
-### ``Team No:8``
-### ``Name : Neeraj Padarthi(37)``
-### ``Name : Pallavi Desai(62)``
-### ``Lab Assignment: 3``
-***
+![](https://github.com/neerajpadarthi/CS5551_TEAM8_LAB37/blob/master/Lab3/Document/names.PNG)
 
 ## Video Demo
 
@@ -177,7 +173,7 @@ Details of developers of these pages are displayed in About Page
 
 ## Contribution Chart
 
-![](https://github.com/neerajpadarthi/CS5551_TEAM8_LAB37/blob/master/Lab2/documnet/contribution.PNG)
+![](https://github.com/neerajpadarthi/CS5551_TEAM8_LAB37/blob/master/Lab3/Document/contribution.PNG)
 
 # References
 
