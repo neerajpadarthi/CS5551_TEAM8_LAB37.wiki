@@ -139,15 +139,16 @@ User can be able to send their queries using this page. There are fields like na
 
 ![](https://github.com/neerajpadarthi/CS5551_TEAM8_LAB37/blob/master/Lab3/Document/contact1.PNG)
 
-Email ID , Name , Subject and Message are taken as input in html page and these fields are accessed in JS using scope in controller. These fields are sent to server using http get function.
+## Contact Page Code
+
+* In google API console page , we enabled Gmail API and then created clientId, clientSecret, refreshToken and accessToken. And which are passed to module.
+* Email ID , Name , Subject and Message are taken as input in html page and these fields are accessed in JS using scope in controller. These fields are sent to server using http get function.
+* To email,from emails, subject and message which are entered by the user are set and is being send totransporter.sendMail funtion.
+* Mail will be successfully sent and user will be prompted with the message.
 
 ![](https://github.com/neerajpadarthi/CS5551_TEAM8_LAB37/blob/master/Lab3/Document/nodeangular.PNG)
 
-In google API console page , we enabled Gmail API and then created clientId, clientSecret, refreshToken and accessToken. And which are passed to module as shown below.
-
 ![](https://github.com/neerajpadarthi/CS5551_TEAM8_LAB37/blob/master/Lab3/Document/nodeser1.PNG)
-
-To email,from emails, subject and message are set and is being send to transporter.sendMail funtion and mail will be successfully sent.
 
 ![](https://github.com/neerajpadarthi/CS5551_TEAM8_LAB37/blob/master/Lab3/Document/nodeser2.PNG)
 
