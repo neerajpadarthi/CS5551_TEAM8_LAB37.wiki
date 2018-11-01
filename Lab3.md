@@ -1,14 +1,14 @@
 ### ``Team No:8``
 ### ``Name : Neeraj Padarthi(37)``
 ### ``Name : Pallavi Desai(62)``
-### ``Lab Assignment: 2``
+### ``Lab Assignment: 3``
 ***
 
 ## Video Demo
 
 
 
-# Objective - Android
+# Objective
 
 * The main objective of this application is that user will login into the page using login details by registering.
 * User will enter places he/she wants to know about and get details about those places.
@@ -18,7 +18,7 @@
 * User will get to know about page and developers through about us page.
 * User will be able to logout of system.
 
-# Features - Android
+# Features
 
 * mongodb is used to store user details.
 * Knowledge graph API is used to get details.
